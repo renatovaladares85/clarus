@@ -81,7 +81,7 @@ jobs:
           - glpi-version: 10.0.x
             php-version: '8.4'
             db-image: mysql:8.4
-    uses: glpi-project/plugin-ci-workflows/.github/workflows/continuous-integration.yml@e64f6feaa4e8656df3ac985a35a50e6f3f4a33eb # v1
+    uses: glpi-project/plugin-ci-workflows/.github/workflows/continuous-integration.yml@afbd101a3ae6bd6ef65e531fb7d6f0e917a22c5b # v1
     with:
       plugin-key: clarus
       glpi-version: ${{ matrix.glpi-version }}
